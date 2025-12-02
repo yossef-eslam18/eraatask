@@ -1,0 +1,48 @@
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    flex-direction: row;
+    justify-content: center;
+    padding: 20px;
+
+}
+
+.card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    background-size: cover;
+}
+
+.card h2 {
+    font-size: 1.5em;
+    margin: 10px 0;
+}
+
+.card p {
+    font-size: 1em;
+    color: #555;
+    padding: 0 10px;
+}
+
+.card .price {
+    font-size: 1.2em;
+    color: #000;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
