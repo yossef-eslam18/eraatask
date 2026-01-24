@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  background-color: white;
+}
+
+.mean {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  gap: 20px;
+  box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.mean img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+}
+
+
+.mean h1 {
+  font-size: 4em;
+  margin-bottom: 0.2em;
+}
